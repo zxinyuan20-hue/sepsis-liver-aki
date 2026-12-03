@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pkl
+*.pkl.gz
+*.csv.gz
+.pgpass
+pgpass.conf
+.DS_Store
+
